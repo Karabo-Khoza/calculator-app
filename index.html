@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
     <title>Calculator</title>
   </head>
   <body>
@@ -10,7 +11,7 @@
       <div class="calculator">
         <form>
           <div class="display">
-            <input type="text" id="display" disabled />
+            <input type="text" id="display" />
           </div>
           <div>
             <input type="button" value="AC" />
@@ -39,7 +40,7 @@
           <div>
             <input type="button" value="00" />
             <input type="button" value="0" />
-            <input type="button" value="=" />
+            <input type="button" value="=" id="equal-sign" />
           </div>
         </form>
       </div>
